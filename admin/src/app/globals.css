@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-black text-primary-white px-6 py-3 rounded-md font-semibold uppercase tracking-wide hover:bg-primary-gray-800 transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-primary-white text-primary-black border-2 border-primary-black px-6 py-3 rounded-md font-semibold uppercase tracking-wide hover:bg-primary-black hover:text-primary-white transition-colors duration-200;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .text-heading {
+    @apply font-heading font-bold uppercase tracking-wide;
+  }
+  
+  .text-body {
+    @apply font-body;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+} 
